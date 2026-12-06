@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>enigma · Software a la medida</title>
-<meta name="description" content="Páginas web, dashboards y aplicaciones hechas a la medida, desde la primera idea hasta producción. Hablas con quien programa y el código es tuyo.">
+<title>enigma · Páginas web y sistemas a la medida</title>
+<meta name="description" content="Páginas web, apps y sistemas a la medida para tu negocio. Nos cuentas qué necesitas y lo dejamos funcionando. Cotiza gratis por WhatsApp.">
 <meta name="theme-color" content="#16314F">
-<meta property="og:title" content="enigma · Software a la medida, hecho como un oficio">
-<meta property="og:description" content="Páginas web, dashboards y aplicaciones a la medida. Entrega promedio en 2 semanas. El código es tuyo.">
+<meta property="og:title" content="enigma · Páginas web y sistemas a la medida">
+<meta property="og:description" content="Páginas web, apps y sistemas para tu negocio, listos en unas 2 semanas. Cotiza gratis por WhatsApp: 81 8075 7974.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316314F'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23D5DFE8' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%23F2B640' stroke-width='1.6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,7 +83,6 @@ ul{padding:0;list-style:none}
 .btn--primary:active{--bg:var(--lamp-press)}
 .btn--ghost{--bg:transparent;--fg:currentColor;border-color:currentColor}
 .btn--ghost:hover{--bg:rgba(213,223,232,.1)}
-.btn--ink{--bg:var(--ink);--fg:var(--paper)}
 .btn--sm{min-height:42px;padding:0 18px;font-size:15px}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -187,21 +186,6 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
 .promises li{display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 14px;border-radius:999px;border:1px solid var(--rule);font-size:15.5px;font-weight:500;background:var(--paper)}
 .promises li svg{flex:none}
 
-/* ---------------- precios ---------------- */
-.prices{border-top:1px solid var(--rule)}
-.price{display:grid;grid-template-columns:72px minmax(0,1fr) 130px 170px;gap:16px clamp(20px,3vw,48px);align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
-.price canvas{width:64px;height:64px}
-.price h3{font:400 28px/1.1 var(--serif);letter-spacing:-.012em}
-.price p{color:var(--ink-2);font-size:16px;margin-top:4px}
-.price__time{font-size:15.5px;color:var(--ink-2)}
-.price__cost{text-align:right;font-size:15px;color:var(--ink-2)}
-.price__cost b{display:block;font:400 32px/1.05 var(--serif);color:var(--ink);letter-spacing:-.015em;font-weight:400}
-.prices-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:32px}
-.prices-foot p{color:var(--ink-2);font-size:15.5px}
-
-#precios .head{margin-bottom:clamp(32px,5vh,48px)}
-#precios .price{padding:14px 0}
-#precios .price canvas{width:56px;height:56px}
 /* ---------------- faq ---------------- */
 .faq{display:grid;grid-template-columns:minmax(150px,3fr) 9fr;gap:24px var(--gutter)}
 .faq__side{display:grid;gap:20px;align-content:start}
@@ -232,7 +216,8 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
 .closing h2{font:400 clamp(44px,6vw,88px)/1 var(--serif);letter-spacing:-.025em;max-width:13ch;color:#F1F5F8;text-wrap:balance}
 .closing .btn-row{justify-content:center}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;padding:24px 0 28px;border-top:1px solid var(--hilo-rule);font-size:15px;color:var(--hilo-2)}
-.foot ul{display:flex;flex-wrap:wrap;gap:4px 28px}
+.closing__wa{color:var(--hilo-2);font-size:16px}
+.closing__wa a{color:var(--hilo)}
 .foot a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .foot a:hover{color:var(--hilo)}
 
@@ -243,11 +228,6 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
 }
 
 /* ---------------- responsive ---------------- */
-@media (max-width:1080px){
-  .price{grid-template-columns:64px minmax(0,1fr) 150px}
-  .price__time{grid-column:2;grid-row:2;margin-top:-10px}
-  .price__cost{grid-column:3;grid-row:1 / span 2}
-}
 @media (max-width:960px){
   .nav__links{display:none}
   .nav__toggle{display:block}
@@ -274,12 +254,6 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
   .service canvas{width:56px;height:56px}
   .service h3{font-size:26px}
   .steps{grid-template-columns:1fr;row-gap:40px}
-  .price{grid-template-columns:52px minmax(0,1fr);gap:6px 16px;align-items:start}
-  .price canvas{width:52px;height:52px;grid-row:span 3}
-  .price__time{grid-column:2;grid-row:auto;margin:6px 0 0}
-  .price__cost{grid-column:2;grid-row:auto;text-align:left;display:flex;align-items:baseline;gap:8px}
-  .price__cost b{display:inline;font-size:26px}
-  .prices-foot .btn,.closing .btn-row .btn{flex:1 1 100%}
   .qa__a p{padding-right:0}
   .closing h2{font-size:clamp(40px,11vw,56px)}
 }
@@ -290,7 +264,7 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
 </head>
 <body>
 <!--
-  enigma · Home — propuesta 4: el girasol cifrado en el inicio (ver arte-algoritmico-girasol.md),
+  enigma · Home — versión sencilla (sin precios, contacto por WhatsApp). Arte: el girasol cifrado en el inicio (ver arte-algoritmico-girasol.md),
   el tejido de rotores de la primera propuesta en el cierre (ver arte-algoritmico.md)
   y los tambores de la Bombe en Servicios y Precios.
 -->
@@ -305,10 +279,9 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
     <nav class="nav__links" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#trabajos">Trabajos</a>
-      <a href="#proceso">Proceso</a>
-      <a href="#precios">Precios</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn--primary btn--sm" href="mailto:hola@enigma.com?subject=Cotizaci%C3%B3n%20de%20proyecto">Cotizar</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#faq">Preguntas</a>
+      <a class="btn btn--primary btn--sm" href="https://wa.me/528180757974?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotizar</a>
     </nav>
     <button class="nav__toggle" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
   </div>
@@ -318,11 +291,10 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
   <ul>
     <li><a href="#servicios">Servicios</a></li>
     <li><a href="#trabajos">Trabajos</a></li>
-    <li><a href="#proceso">Proceso</a></li>
-    <li><a href="#precios">Precios</a></li>
-    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#proceso">Cómo trabajamos</a></li>
+    <li><a href="#faq">Preguntas</a></li>
   </ul>
-  <a class="btn btn--primary" href="mailto:hola@enigma.com?subject=Cotizaci%C3%B3n%20de%20proyecto">Cotizar un proyecto</a>
+  <a class="btn btn--primary" href="https://wa.me/528180757974?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
 </div>
 
 <main id="contenido">
@@ -332,20 +304,20 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
     <div class="hero__art" aria-hidden="true"><canvas id="machine"></canvas></div>
     <div class="wrap">
       <div class="hero__text">
-        <h1 data-in style="--d:0">Software a la medida, hecho como un oficio.</h1>
-        <p class="hero__lead" data-in style="--d:1">Páginas web, dashboards y aplicaciones hechas a la medida, desde la primera idea hasta que están en producción. Tú hablas con quien programa, y el código es tuyo.</p>
+        <h1 data-in style="--d:0">Tu página web o sistema, hecho a la medida.</h1>
+        <p class="hero__lead" data-in style="--d:1">Hacemos páginas web, apps y sistemas para tu negocio. Tú nos cuentas qué necesitas y nosotros nos encargamos de todo hasta dejarlo funcionando. No necesitas saber nada de tecnología.</p>
         <div class="btn-row" data-in style="--d:2">
-          <a class="btn btn--primary" href="mailto:hola@enigma.com?subject=Cotizaci%C3%B3n%20de%20proyecto">Cotizar un proyecto</a>
+          <a class="btn btn--primary" href="https://wa.me/528180757974?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
           <a class="btn btn--ghost" href="#trabajos">Ver trabajos</a>
         </div>
         <ul class="oficios" data-in style="--d:3" aria-label="Especialidades">
-          <li>Páginas web</li><li>Dashboards</li><li>Aplicaciones web</li><li>Paneles de administración</li><li>Sistemas a medida</li><li>Automatizaciones</li>
+          <li>Páginas web</li><li>Catálogos en línea</li><li>Apps</li><li>Reportes y gráficas</li><li>Sistemas para tu negocio</li><li>Tareas automáticas</li>
         </ul>
       </div>
       <dl class="metrics" data-in style="--d:4">
-        <div class="metric"><dt class="sr">Entrega</dt><dd><b>2 sem</b></dd><dd><span>Tiempo de entrega promedio</span></dd></div>
-        <div class="metric"><dt class="sr">Propiedad</dt><dd><b>100%</b></dd><dd><span>Tuyo: código, cuentas y datos</span></dd></div>
-        <div class="metric"><dt class="sr">Respuesta</dt><dd><b>&lt; 24 h</b></dd><dd><span>Respondemos en menos de 24 hrs</span></dd></div>
+        <div class="metric"><dt class="sr">Entrega</dt><dd><b>2 sem</b></dd><dd><span>Lo tienes listo en unas 2 semanas</span></dd></div>
+        <div class="metric"><dt class="sr">Propiedad</dt><dd><b>100%</b></dd><dd><span>Todo queda a tu nombre</span></dd></div>
+        <div class="metric"><dt class="sr">Respuesta</dt><dd><b>&lt; 24 h</b></dd><dd><span>Te contestamos en menos de un día</span></dd></div>
       </dl>
     </div>
   </section>
@@ -355,32 +327,32 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
     <div class="wrap">
       <div class="head">
         <p class="head__tag">Qué hacemos</p>
-        <h2 class="h2">Cuatro tipos de proyecto, un mismo equipo.</h2>
+        <h2 class="h2">Lo que podemos hacer por tu negocio.</h2>
       </div>
       <div class="services">
         <article class="service">
           <canvas data-emblem="Páginas web" data-rotors="1" aria-hidden="true"></canvas>
           <h3>Páginas web</h3>
-          <p>Sitios rápidos que presentan tu negocio y convierten visitas en clientes.</p>
-          <ul><li>Landing pages</li><li>Sitios corporativos</li><li>SEO y analítica</li></ul>
+          <p>Para que tus clientes te encuentren en internet, vean lo que ofreces y te escriban.</p>
+          <ul><li>Página de tu negocio</li><li>Catálogo de productos</li><li>Aparecer en Google</li></ul>
         </article>
         <article class="service">
-          <canvas data-emblem="Dashboards" data-rotors="2" aria-hidden="true"></canvas>
-          <h3>Dashboards</h3>
-          <p>Tus números en un solo lugar, actualizados y fáciles de leer.</p>
-          <ul><li>Reportes y KPIs</li><li>Conexión a tus datos</li><li>Exportar a Excel / PDF</li></ul>
+          <canvas data-emblem="Reportes" data-rotors="2" aria-hidden="true"></canvas>
+          <h3>Reportes y gráficas</h3>
+          <p>Mira cómo va tu negocio en una sola pantalla, siempre al día.</p>
+          <ul><li>Ventas y gastos</li><li>Gráficas fáciles de leer</li><li>Descarga en Excel o PDF</li></ul>
         </article>
         <article class="service">
           <canvas data-emblem="Aplicaciones" data-rotors="3" aria-hidden="true"></canvas>
-          <h3>Aplicaciones</h3>
-          <p>Herramientas web y móviles con usuarios, permisos y flujos completos.</p>
-          <ul><li>Apps web y PWA</li><li>Paneles de administración</li><li>Login y roles</li></ul>
+          <h3>Apps</h3>
+          <p>Herramientas para tu equipo o tus clientes, que se usan desde el celular o la computadora.</p>
+          <ul><li>Celular y computadora</li><li>Cada quien con su usuario</li><li>Tú decides quién ve qué</li></ul>
         </article>
         <article class="service">
           <canvas data-emblem="Sistemas a medida" data-rotors="4" aria-hidden="true"></canvas>
-          <h3>Sistemas a medida</h3>
-          <p>Software que reemplaza hojas de cálculo y procesos manuales.</p>
-          <ul><li>Integraciones y APIs</li><li>Automatizaciones</li><li>Migración de sistemas</li></ul>
+          <h3>Sistemas para tu negocio</h3>
+          <p>Deja atrás las hojas de Excel, las libretas y las tareas que repites todos los días.</p>
+          <ul><li>Inventario, citas o pedidos</li><li>Tareas que se hacen solas</li><li>Pasamos tu información actual</li></ul>
         </article>
       </div>
     </div>
@@ -391,37 +363,37 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
     <div class="wrap">
       <div class="head">
         <p class="head__tag">Trabajos</p>
-        <h2 class="h2">Proyectos recientes</h2>
+        <h2 class="h2">Algunos proyectos</h2>
       </div>
       <div class="work">
         <div class="tabs" role="tablist" aria-label="Proyectos" id="tabs">
           <button class="tab" role="tab" id="tab-frasco" aria-controls="panel" aria-selected="true"
             data-video="videos/frasco-finanzas.mp4" data-url="frasco.app/resumen"
-            data-spec='[["Tipo","Dashboard web · PWA"],["Pantallas","6 módulos"],["Gráficas","Tendencias y categorías"],["Tema","Claro y oscuro"]]'>
+            data-spec='[["Qué es","App de finanzas"],["Pantallas","6"],["Muestra","Gráficas de gastos"],["Se usa en","Celular y computadora"]]'>
             <span class="tab__name">Frasco · Finanzas</span>
             <span class="tab__more"><div>
-              <span class="tab__title">Finanzas personales que se leen de un vistazo</span>
-              <span class="tab__desc">Fondos de ahorro, movimientos, deudas y reportes en seis pantallas, con modo claro y oscuro.</span>
+              <span class="tab__title">Tus finanzas personales, claras de un vistazo</span>
+              <span class="tab__desc">Ahorros, gastos, deudas y reportes en una sola app, con modo claro y oscuro.</span>
             </div></span>
             <span class="tab__bar" aria-hidden="true"></span>
           </button>
           <button class="tab" role="tab" id="tab-hangar" aria-controls="panel" aria-selected="false" tabindex="-1"
             data-video="videos/hangar-panel.mp4" data-url="hangar.local/dashboard"
-            data-spec='[["Tipo","Panel de administración"],["Apps monitoreadas","9"],["Métricas","CPU · RAM · disco · temp"],["Extras","Consola SSH · cron"]]'>
+            data-spec='[["Qué es","Panel de control"],["Revisa","9 programas"],["Muestra","Memoria, disco y temperatura"],["Extra","Tareas automáticas"]]'>
             <span class="tab__name">Hangar · Servidores</span>
             <span class="tab__more"><div>
-              <span class="tab__title">Servidores bajo control sin abrir la terminal</span>
-              <span class="tab__desc">Apps, servicios, backups y tareas programadas, con métricas en tiempo real y consola integrada.</span>
+              <span class="tab__title">Un panel para cuidar tus servidores sin escribir comandos</span>
+              <span class="tab__desc">Muestra en tiempo real cómo están los equipos, maneja los respaldos y programa tareas automáticas.</span>
             </div></span>
             <span class="tab__bar" aria-hidden="true"></span>
           </button>
           <button class="tab" role="tab" id="tab-nas" aria-controls="panel" aria-selected="false" tabindex="-1"
             data-video="videos/nas-apertura-y-papelera.mp4" data-url="nas.casa/mi-carpeta"
-            data-spec='[["Tipo","App web"],["Usuarios","Perfiles múltiples"],["Funciones","Carpetas · papelera · preview"],["Diseño","Tema propio"]]'>
+            data-spec='[["Qué es","Nube privada"],["Usuarios","Varios perfiles"],["Funciones","Carpetas y papelera"],["Diseño","Propio"]]'>
             <span class="tab__name">NAS · Archivos</span>
             <span class="tab__more"><div>
-              <span class="tab__title">Una nube privada con identidad propia</span>
-              <span class="tab__desc">Selector de usuarios, carpetas, vista previa, arrastrar y soltar, y papelera con recuperación.</span>
+              <span class="tab__title">Tu propia nube para guardar archivos</span>
+              <span class="tab__desc">Como Google Drive, pero tuya: cada persona con su perfil, carpetas, vista previa y una papelera para recuperar lo borrado.</span>
             </div></span>
             <span class="tab__bar" aria-hidden="true"></span>
           </button>
@@ -443,10 +415,10 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
             </div>
           </div>
           <dl class="spec" id="spec">
-            <div><dt>Tipo</dt><dd>Dashboard web · PWA</dd></div>
-            <div><dt>Pantallas</dt><dd>6 módulos</dd></div>
-            <div><dt>Gráficas</dt><dd>Tendencias y categorías</dd></div>
-            <div><dt>Tema</dt><dd>Claro y oscuro</dd></div>
+            <div><dt>Qué es</dt><dd>App de finanzas</dd></div>
+            <div><dt>Pantallas</dt><dd>6</dd></div>
+            <div><dt>Muestra</dt><dd>Gráficas de gastos</dd></div>
+            <div><dt>Se usa en</dt><dd>Celular y computadora</dd></div>
           </dl>
         </div>
       </div>
@@ -459,120 +431,74 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
       <div class="head">
         <p class="head__tag">Cómo trabajamos</p>
         <div class="head__body">
-          <h2 class="h2">Un proceso corto y visible.</h2>
-          <p class="lead">Cada semana ves avances reales, no presentaciones.</p>
+          <h2 class="h2">Así de sencillo.</h2>
+          <p class="lead">Cada semana te enseñamos cómo va, para que lo pruebes y nos digas qué cambiar.</p>
         </div>
       </div>
       <ol class="steps" role="list" style="list-style:none;margin:0;padding-left:0">
         <li class="step">
           <p class="step__when">Día 1</p>
-          <h3>Descubrimiento</h3>
-          <p>Entendemos tu negocio, definimos alcance, precio y fecha de entrega por escrito.</p>
+          <h3>Platicamos</h3>
+          <p>Nos cuentas tu idea. Dejamos por escrito qué se va a hacer, cuánto cuesta y cuándo se entrega.</p>
         </li>
         <li class="step">
           <p class="step__when">Primeros días</p>
           <h3>Diseño</h3>
-          <p>Pantallas navegables para que veas y pruebes el producto antes de programarlo.</p>
+          <p>Te mostramos cómo se va a ver para que lo apruebes antes de construirlo.</p>
         </li>
         <li class="step">
           <p class="step__when">1 a 3 semanas</p>
-          <h3>Desarrollo</h3>
-          <p>Avances en un entorno de prueba donde puedes usarlo y comentar.</p>
+          <h3>Construcción</h3>
+          <p>Lo hacemos y cada semana puedes probarlo y pedir cambios.</p>
         </li>
         <li class="step">
           <p class="step__when">Día de entrega</p>
-          <h3>En producción</h3>
-          <p>Publicamos, capacitamos a tu equipo y te acompañamos 30 días.</p>
+          <h3>Listo para usarse</h3>
+          <p>Lo publicamos, te enseñamos a usarlo y te acompañamos 30 días.</p>
         </li>
       </ol>
       <ul class="promises" aria-label="Garantías">
-        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Precio fijo por alcance</li>
-        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Código en tu GitHub</li>
-        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Entregas semanales</li>
-        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Hosting incluido el primer año</li>
-        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>30 días de soporte</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Precio fijo, sin sorpresas</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Todo queda a tu nombre</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Avances cada semana</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Primer año en internet sin costo</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 8.2l2 2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>30 días de ayuda después de entregar</li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ Precios ============ -->
-  <section class="section" id="precios">
-    <div class="wrap">
-      <div class="head">
-        <p class="head__tag">Precios</p>
-        <div class="head__body">
-          <h2 class="h2">Precios de referencia</h2>
-          <p class="lead">Tiempo estimado de 1 a 2 semanas. El plazo final se pacta al momento de cotizar.</p>
-        </div>
-      </div>
-      <!-- El número de anillos de cada sello crece con la complejidad del proyecto -->
-      <div class="prices" role="list">
-        <div class="price" role="listitem">
-          <canvas data-emblem="Landing page" data-rotors="1" data-spin aria-hidden="true"></canvas>
-          <div><h3>Landing page</h3><p>Una página que presenta tu negocio y capta contactos.</p></div>
-          <p class="price__time">1 semana</p>
-          <p class="price__cost">Desde <b>$800</b></p>
-        </div>
-        <div class="price" role="listitem">
-          <canvas data-emblem="Sitio web" data-rotors="2" data-spin aria-hidden="true"></canvas>
-          <div><h3>Sitio web</h3><p>Varias secciones, blog o catálogo que tú administras.</p></div>
-          <p class="price__time">1 semana</p>
-          <p class="price__cost">Desde <b>$2,000</b></p>
-        </div>
-        <div class="price" role="listitem">
-          <canvas data-emblem="Dashboard" data-rotors="3" data-spin aria-hidden="true"></canvas>
-          <div><h3>Dashboard</h3><p>Tus datos conectados, con reportes y gráficas.</p></div>
-          <p class="price__time">2 semanas</p>
-          <p class="price__cost">Desde <b>$4,500</b></p>
-        </div>
-        <div class="price" role="listitem">
-          <canvas data-emblem="App web" data-rotors="4" data-spin aria-hidden="true"></canvas>
-          <div><h3>App web</h3><p>Usuarios, permisos y flujos completos de trabajo.</p></div>
-          <p class="price__time">2 semanas</p>
-          <p class="price__cost">Desde <b>$8,000</b></p>
-        </div>
-        <div class="price" role="listitem">
-          <canvas data-emblem="Sistema a medida" data-rotors="5" data-spin aria-hidden="true"></canvas>
-          <div><h3>Sistema a medida</h3><p>Plataformas con integraciones, roles y varios módulos.</p></div>
-          <p class="price__time">3 semanas</p>
-          <p class="price__cost">Desde <b>$15,000</b></p>
-        </div>
-      </div>
-      <div class="prices-foot">
-        <p>Precios en USD · 50% al iniciar, 50% al entregar.</p>
-        <a class="btn btn--ink" href="mailto:hola@enigma.com?subject=Cotizaci%C3%B3n%20de%20proyecto">Cotizar un proyecto</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
-  <section class="section section--surface" id="faq">
+  <!-- ============ Preguntas ============ -->
+  <section class="section" id="faq">
     <div class="wrap">
       <div class="faq">
         <div class="faq__side">
           <h2 class="h2">Preguntas frecuentes</h2>
-          <p>¿Otra duda? Escríbenos a <a class="ul" href="mailto:hola@enigma.com">hola@enigma.com</a>.</p>
+          <p>¿Otra duda? Escríbenos por <a class="ul" href="https://wa.me/528180757974?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">WhatsApp</a>.</p>
         </div>
         <div class="qa" id="qa">
           <div class="qa__item">
-            <h3><button class="qa__q" aria-expanded="false" aria-controls="a1" id="q1">¿Cuánto tarda un proyecto?<span class="qa__icon" aria-hidden="true"></span></button></h3>
-            <div class="qa__a" id="a1" role="region" aria-labelledby="q1"><div><p>Una landing, de 1 a 2 semanas. Un dashboard o una app, de 4 a 10 semanas según el alcance. Lo fijamos por escrito antes de empezar.</p></div></div>
+            <h3><button class="qa__q" aria-expanded="false" aria-controls="a1" id="q1">¿Cuánto cuesta?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="a1" role="region" aria-labelledby="q1"><div><p>Depende de lo que necesites. Escríbenos por WhatsApp, cuéntanos tu idea y te damos un precio fijo, sin compromiso.</p></div></div>
           </div>
           <div class="qa__item">
-            <h3><button class="qa__q" aria-expanded="false" aria-controls="a2" id="q2">¿El código es mío?<span class="qa__icon" aria-hidden="true"></span></button></h3>
-            <div class="qa__a" id="a2" role="region" aria-labelledby="q2"><div><p>Sí. Trabajamos en tu repositorio desde el primer día y al terminar no hay licencias ni dependencias con nosotros.</p></div></div>
+            <h3><button class="qa__q" aria-expanded="false" aria-controls="a2" id="q2">¿Cuánto tarda?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="a2" role="region" aria-labelledby="q2"><div><p>Una página sencilla, de 1 a 2 semanas. Una app o un sistema, de 4 a 10 semanas, según lo que lleve. La fecha queda por escrito antes de empezar.</p></div></div>
           </div>
           <div class="qa__item">
-            <h3><button class="qa__q" aria-expanded="false" aria-controls="a3" id="q3">¿Pueden trabajar sobre un sistema que ya tengo?<span class="qa__icon" aria-hidden="true"></span></button></h3>
-            <div class="qa__a" id="a3" role="region" aria-labelledby="q3"><div><p>Sí. Hacemos una revisión técnica corta y te decimos si conviene mejorarlo o reconstruirlo.</p></div></div>
+            <h3><button class="qa__q" aria-expanded="false" aria-controls="a3" id="q3">¿Necesito saber de tecnología?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="a3" role="region" aria-labelledby="q3"><div><p>No. Tú nos dices qué necesita tu negocio y nosotros nos encargamos de todo lo técnico. Al terminar te enseñamos a usarlo.</p></div></div>
           </div>
           <div class="qa__item">
-            <h3><button class="qa__q" aria-expanded="false" aria-controls="a4" id="q4">¿Qué pasa después de la entrega?<span class="qa__icon" aria-hidden="true"></span></button></h3>
-            <div class="qa__a" id="a4" role="region" aria-labelledby="q4"><div><p>Tienes 30 días de soporte incluido. Después puedes contratar un plan mensual de mantenimiento o seguir por tu cuenta.</p></div></div>
+            <h3><button class="qa__q" aria-expanded="false" aria-controls="a4" id="q4">Ya tengo una página o un sistema. ¿Lo pueden mejorar?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="a4" role="region" aria-labelledby="q4"><div><p>Sí. Lo revisamos y te decimos con honestidad si conviene arreglarlo o hacerlo de nuevo.</p></div></div>
           </div>
           <div class="qa__item">
-            <h3><button class="qa__q" aria-expanded="false" aria-controls="a5" id="q5">¿Cómo se paga?<span class="qa__icon" aria-hidden="true"></span></button></h3>
-            <div class="qa__a" id="a5" role="region" aria-labelledby="q5"><div><p>Precio fijo: 50% al iniciar y 50% al entregar. Los proyectos grandes se dividen por hitos.</p></div></div>
+            <h3><button class="qa__q" aria-expanded="false" aria-controls="a5" id="q5">¿Qué pasa después de la entrega?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="a5" role="region" aria-labelledby="q5"><div><p>Tienes 30 días de ayuda incluidos para dudas o ajustes. Después puedes contratar un plan mensual de mantenimiento o seguir por tu cuenta.</p></div></div>
+          </div>
+          <div class="qa__item">
+            <h3><button class="qa__q" aria-expanded="false" aria-controls="a6" id="q6">¿Cómo se paga?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="a6" role="region" aria-labelledby="q6"><div><p>La mitad al empezar y la otra mitad al entregar. Si el proyecto es grande, se paga por etapas.</p></div></div>
           </div>
         </div>
       </div>
@@ -586,20 +512,14 @@ body.menu-open .nav{background:transparent;color:var(--hilo);box-shadow:none;bac
   <div class="wrap">
     <div class="closing__main">
       <p class="closing__tag">Empecemos</p>
-      <h2>Tu próxima herramienta, hecha a la medida.</h2>
+      <h2>Cuéntanos tu idea. La cotización es gratis.</h2>
       <div class="btn-row">
-        <a class="btn btn--primary" href="mailto:hola@enigma.com?subject=Cotizaci%C3%B3n%20de%20proyecto">Cotizar un proyecto</a>
-        <!-- TODO: agregar el número de WhatsApp: https://wa.me/<número> -->
-        <a class="btn btn--ghost" href="https://wa.me/" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn--primary" href="https://wa.me/528180757974?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
       </div>
+      <p class="closing__wa">WhatsApp <a class="ul" href="https://wa.me/528180757974?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">81 8075 7974</a></p>
     </div>
     <div class="foot">
       <p>© 2026 enigma · Estudio de software</p>
-      <ul>
-        <li><a class="ul" href="mailto:hola@enigma.com">hola@enigma.com</a></li>
-        <li><a class="ul" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a class="ul" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
     </div>
   </div>
 </footer>
